@@ -35,7 +35,7 @@ function render(){
  [t('Customer churn prediction','고객 이탈 요인 분석 및 예측'),'SK Magic · '+t('Predictive modeling','예측 모델링'),
  t('I analyzed factors associated with customer churn and built a model to predict which customers were likely to leave.','고객 이탈과 관련된 요인을 분석하고 이탈 가능성을 예측하는 AI 모델을 개발했습니다.')],
  [t('Automated table extraction from PDFs','PDF 표를 엑셀로 변환하는 업무 자동화'),'SK Magic · OCR · Python',
- t('I built an OCR workflow that converts tables embedded as images in PDFs into Excel spreadsheets. I tested the conversion on ten PDF files.','PDF에 이미지로 삽입된 표를 OCR로 읽어 엑셀로 변환하는 모듈을 개발하고 PDF 10개로 변환 결과를 검증했습니다.')],
+ t('I built an OCR module that reads tables embedded as images in PDFs and exports them to Excel, reducing the need to retype data by hand.','PDF에 이미지로 삽입된 표를 OCR로 읽어 엑셀 파일로 자동 변환하는 모듈을 개발했습니다. 표의 내용을 일일이 옮겨 적는 작업을 줄였습니다.')],
  [t('Detecting unencrypted personal data','비암호화 개인정보 검출 및 적재'),'SK Magic · MySQL · Python · Modin',
  t('I automated checks for unencrypted personal data in database records. Processing records in batches reduced memory use when handling large tables.','데이터베이스에서 암호화되지 않은 개인정보를 찾아 결과를 적재하는 작업을 자동화했습니다. 대용량 테이블을 나누어 처리해 메모리 부족 문제를 해결했습니다.')]
  ]
